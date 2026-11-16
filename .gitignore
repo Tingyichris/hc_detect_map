@@ -1,0 +1,11 @@
+# Nested applications maintain their own Git repositories.
+/backend/
+/frontend/
+/server/
+
+# Runtime artifacts.
+/logs/
+*.log
+__pycache__/
+*.py[cod]
+
