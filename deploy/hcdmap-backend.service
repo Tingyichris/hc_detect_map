@@ -1,0 +1,17 @@
+[Unit]
+Description=HC Detect Map backend API
+After=network-online.target mariadb.service mosquitto.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=hc
+Group=hc
+WorkingDirectory=/home/hc/hc_detect_map/backend
+EnvironmentFile=/home/hc/hc_detect_map/.env
+ExecStart=/home/hc/hc_detect_map/.venv/bin/python -m hcdmap_backend
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

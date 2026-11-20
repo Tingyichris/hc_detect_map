@@ -1,0 +1,18 @@
+[Unit]
+Description=HC Detect Map fusion and WebSocket service
+After=network-online.target mosquitto.service hcdmap-backend.service
+Wants=network-online.target
+Requires=hcdmap-backend.service
+
+[Service]
+Type=simple
+User=hc
+Group=hc
+WorkingDirectory=/home/hc/hc_detect_map/server
+EnvironmentFile=/home/hc/hc_detect_map/.env
+ExecStart=/home/hc/hc_detect_map/.venv/bin/python -m hcdmap_server
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
