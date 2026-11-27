@@ -1,7 +1,4 @@
-# Nested applications maintain their own Git repositories.
-/backend/
-/frontend/
-/server/
+# Nested applications are tracked as Git submodules.
 
 # Runtime artifacts.
 /logs/

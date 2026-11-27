@@ -1,0 +1,9 @@
+[submodule "server"]
+	path = server
+	url = https://github.com/Tingyichris/hc_detect_map_server.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Tingyichris/hc_detect_map_frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Tingyichris/hc_detect_map_backend.git
