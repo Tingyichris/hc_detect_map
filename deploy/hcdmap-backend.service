@@ -7,9 +7,9 @@ Wants=network-online.target
 Type=simple
 User=hc
 Group=hc
-WorkingDirectory=/home/hc/hc_detect_map/backend
-EnvironmentFile=/home/hc/hc_detect_map/.env
-ExecStart=/home/hc/hc_detect_map/.venv/bin/python -m hcdmap_backend
+WorkingDirectory=/home/hc/api/backend
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/hc/api/.venv/bin/python -m hcdmap_backend
 Restart=on-failure
 RestartSec=3
 

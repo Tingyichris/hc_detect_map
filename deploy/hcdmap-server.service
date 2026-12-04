@@ -8,9 +8,9 @@ Requires=hcdmap-backend.service
 Type=simple
 User=hc
 Group=hc
-WorkingDirectory=/home/hc/hc_detect_map/server
-EnvironmentFile=/home/hc/hc_detect_map/.env
-ExecStart=/home/hc/hc_detect_map/.venv/bin/python -m hcdmap_server
+WorkingDirectory=/home/hc/api/server
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/hc/api/.venv/bin/python -m hcdmap_server
 Restart=on-failure
 RestartSec=3
 

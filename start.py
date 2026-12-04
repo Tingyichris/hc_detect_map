@@ -37,11 +37,16 @@ IS_WIN = os.name == "nt"
 PY = sys.executable
 
 DB_PATH = BACKEND / "dev.db"
+# Local overrides of the production values in backend/server `constants.py`.
 COMMON_ENV = {
     "HCDMAP_STORE_ID": "store-001",
     "HCDMAP_MQTT_HOST": "127.0.0.1",
     "HCDMAP_MQTT_PORT": "1883",
+    "HCDMAP_MQTT_USERNAME": "",
+    "HCDMAP_MQTT_PASSWORD": "",
+    "HCDMAP_HTTP_PORT": "8000",
     "HCDMAP_SERVICE_TOKEN": "dev-service-token",
+    "HCDMAP_BACKEND_SERVICE_TOKEN": "dev-service-token",
     "HCDMAP_DB_URL": f"sqlite:///{DB_PATH.as_posix()}",
     "HCDMAP_BACKEND_URL": "http://127.0.0.1:8000",
     "HCDMAP_CORS_ORIGINS": "http://localhost:5173,http://127.0.0.1:5173",
